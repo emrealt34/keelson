@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:37:36.156142409Z",
+ "generated_at": "2026-12-17T16:27:31.477048841Z",
  "note": "Frozen read API. This static site renders this snapshot; run the Go backend for live data.",
  "deposits": [
   100,
@@ -10,7 +10,7 @@
  "responses": {
   "/api/v1/alpha?days=90": {
    "window_days": 90,
-   "generated_at": "2026-12-17T09:37:36.157391221Z",
+   "generated_at": "2026-12-17T16:27:31.478217784Z",
    "venues": [
     {
      "venue_id": "ecf788e3-d2ef-4fdd-9ece-8a2d96226ddf",
@@ -497,8 +497,8 @@
       },
       {
        "date": "2026-12-17",
-       "apy": 0.00166,
-       "tvl_usd": 15998439
+       "apy": 0.00163,
+       "tvl_usd": 15117543
       }
      ]
     },
@@ -1331,9 +1331,9 @@
   "/api/v1/carry": {
    "version": "carry-model-v1.0",
    "registry": "rates-2026-10-21",
-   "generated_at": "2026-12-17T09:37:37.326860864Z",
-   "window_days": 255,
-   "benchmark_apy": 5.34,
+   "generated_at": "2026-12-17T16:27:45.758750497Z",
+   "window_days": 256,
+   "benchmark_apy": 5.55,
    "rows": [
     {
      "code": "TR",
@@ -1343,17 +1343,17 @@
      "inflation": 29.73,
      "real_rate": 7.27,
      "rate_name": "CBRT rate",
-     "spot_now": 51.283,
+     "spot_now": 51.307,
      "spot_year_ago": 42.724,
-     "currency_move_pct": -16.69,
-     "local_return_usd_pct": 14.14,
+     "currency_move_pct": -16.73,
+     "local_return_usd_pct": 14.08,
      "breakeven_depreciation_pct": 33.12,
      "vol_annual_pct": 1.41,
      "max_drawdown_pct": 0.28,
      "band": "C",
      "verdict": "paid",
-     "excess_vs_usd_bps": 880,
-     "days": 255,
+     "excess_vs_usd_bps": 853,
+     "days": 256,
      "source": "CBRT MPC 2026-09-10; TÜİK CPI Sep 2026",
      "as_of": "2026-09-10"
     },
@@ -1363,17 +1363,17 @@
      "currency": "BRL",
      "policy_rate": 13.75,
      "rate_name": "Selic rate",
-     "spot_now": 5.7535,
+     "spot_now": 5.7207,
      "spot_year_ago": 5.5023,
-     "currency_move_pct": -4.37,
-     "local_return_usd_pct": 8.78,
+     "currency_move_pct": -3.82,
+     "local_return_usd_pct": 9.41,
      "breakeven_depreciation_pct": 9.87,
-     "vol_annual_pct": 16.36,
+     "vol_annual_pct": 16.34,
      "max_drawdown_pct": 12.27,
      "band": "D",
      "verdict": "paid",
-     "excess_vs_usd_bps": 344,
-     "days": 255,
+     "excess_vs_usd_bps": 386,
+     "days": 256,
      "source": "BCB Copom, 2026-09-16",
      "as_of": "2026-09-16"
     },
@@ -1383,17 +1383,17 @@
      "currency": "MXN",
      "policy_rate": 6.5,
      "rate_name": "Banxico rate",
-     "spot_now": 19.8645,
+     "spot_now": 19.8562,
      "spot_year_ago": 17.9858,
-     "currency_move_pct": -9.46,
-     "local_return_usd_pct": -3.57,
+     "currency_move_pct": -9.42,
+     "local_return_usd_pct": -3.53,
      "breakeven_depreciation_pct": 2.62,
-     "vol_annual_pct": 8.8,
+     "vol_annual_pct": 8.78,
      "max_drawdown_pct": 6.6,
      "band": "C",
      "verdict": "did not pay",
-     "excess_vs_usd_bps": -891,
-     "days": 255,
+     "excess_vs_usd_bps": -908,
+     "days": 256,
      "source": "Banxico, 2026-09-24",
      "as_of": "2026-09-24"
     },
@@ -1403,17 +1403,17 @@
      "currency": "INR",
      "policy_rate": 5.5,
      "rate_name": "RBI rate",
-     "spot_now": 92.1,
+     "spot_now": 92.3,
      "spot_year_ago": 90.37,
-     "currency_move_pct": -1.88,
-     "local_return_usd_pct": 3.52,
+     "currency_move_pct": -2.09,
+     "local_return_usd_pct": 3.29,
      "breakeven_depreciation_pct": 1.62,
-     "vol_annual_pct": 5.39,
+     "vol_annual_pct": 5.38,
      "max_drawdown_pct": 4.99,
      "band": "B",
      "verdict": "did not pay",
-     "excess_vs_usd_bps": -182,
-     "days": 255,
+     "excess_vs_usd_bps": -226,
+     "days": 256,
      "source": "RBI MPC, 2026-10-07",
      "as_of": "2026-10-07"
     },
@@ -1433,7 +1433,7 @@
      "band": "D",
      "verdict": "not enough data",
      "excess_vs_usd_bps": 0,
-     "days": 255,
+     "days": 256,
      "source": "Federal Reserve H.15, 2026-10-20",
      "as_of": "2026-10-20"
     },
@@ -1443,17 +1443,17 @@
      "currency": "EUR",
      "policy_rate": 2.5,
      "rate_name": "ECB rate",
-     "spot_now": 0.93423,
+     "spot_now": 0.93362,
      "spot_year_ago": 0.8531,
-     "currency_move_pct": -8.68,
-     "local_return_usd_pct": -6.4,
+     "currency_move_pct": -8.62,
+     "local_return_usd_pct": -6.34,
      "breakeven_depreciation_pct": -1.38,
-     "vol_annual_pct": 5.56,
+     "vol_annual_pct": 5.55,
      "max_drawdown_pct": 3.07,
      "band": "B",
      "verdict": "did not pay",
-     "excess_vs_usd_bps": -1174,
-     "days": 255,
+     "excess_vs_usd_bps": -1189,
+     "days": 256,
      "source": "ECB, effective 2026-09-16",
      "as_of": "2026-09-16"
     }
@@ -1462,9 +1462,9 @@
   },
   "/api/v1/cherry": {
    "version": "cherry-model-v1.0",
-   "window_days": 364,
+   "window_days": 365,
    "start": "2025-12-17",
-   "end": "2026-12-16",
+   "end": "2026-12-17",
    "fee_bps": 50,
    "us_inflation_pct": 3.7,
    "markets": [
@@ -1477,12 +1477,12 @@
      "as_of": "2026-09-10",
      "policy_rate": 37,
      "inflation_pct": 29.73,
-     "fx_move_pct": -16.69,
-     "gross_usd_pct": 14.04,
-     "net_usd_pct": 13.54,
-     "real_usd_pct": 9.49,
+     "fx_move_pct": -16.73,
+     "gross_usd_pct": 14.08,
+     "net_usd_pct": 13.58,
+     "real_usd_pct": 9.53,
      "real_local_pct": 7.27,
-     "days": 364
+     "days": 365
     },
     {
      "code": "BR",
@@ -1493,12 +1493,12 @@
      "as_of": "2026-09-16",
      "policy_rate": 13.75,
      "inflation_pct": 4.58,
-     "fx_move_pct": -4.37,
-     "gross_usd_pct": 8.75,
-     "net_usd_pct": 8.25,
-     "real_usd_pct": 4.39,
+     "fx_move_pct": -3.82,
+     "gross_usd_pct": 9.41,
+     "net_usd_pct": 8.91,
+     "real_usd_pct": 5.02,
      "real_local_pct": 9.17,
-     "days": 364
+     "days": 365
     },
     {
      "code": "US",
@@ -1510,11 +1510,11 @@
      "policy_rate": 3.88,
      "inflation_pct": 3.7,
      "fx_move_pct": 0,
-     "gross_usd_pct": 3.87,
-     "net_usd_pct": 3.37,
-     "real_usd_pct": -0.32,
+     "gross_usd_pct": 3.88,
+     "net_usd_pct": 3.38,
+     "real_usd_pct": -0.31,
      "real_local_pct": 0.18,
-     "days": 364
+     "days": 365
     },
     {
      "code": "IN",
@@ -1525,12 +1525,12 @@
      "as_of": "2026-10-07",
      "policy_rate": 5.5,
      "inflation_pct": 5.54,
-     "fx_move_pct": -1.88,
-     "gross_usd_pct": 3.5,
-     "net_usd_pct": 3,
-     "real_usd_pct": -0.68,
+     "fx_move_pct": -2.09,
+     "gross_usd_pct": 3.29,
+     "net_usd_pct": 2.79,
+     "real_usd_pct": -0.88,
      "real_local_pct": -0.04,
-     "days": 364
+     "days": 365
     },
     {
      "code": "MX",
@@ -1541,12 +1541,12 @@
      "as_of": "2026-09-24",
      "policy_rate": 6.5,
      "inflation_pct": 3.45,
-     "fx_move_pct": -9.46,
-     "gross_usd_pct": -3.59,
-     "net_usd_pct": -4.09,
-     "real_usd_pct": -7.51,
+     "fx_move_pct": -9.42,
+     "gross_usd_pct": -3.53,
+     "net_usd_pct": -4.03,
+     "real_usd_pct": -7.45,
      "real_local_pct": 3.05,
-     "days": 364
+     "days": 365
     },
     {
      "code": "EU",
@@ -1557,19 +1557,19 @@
      "as_of": "2026-09-16",
      "policy_rate": 2.5,
      "inflation_pct": 3.8,
-     "fx_move_pct": -8.68,
-     "gross_usd_pct": -6.41,
-     "net_usd_pct": -6.91,
-     "real_usd_pct": -10.23,
+     "fx_move_pct": -8.62,
+     "gross_usd_pct": -6.34,
+     "net_usd_pct": -6.84,
+     "real_usd_pct": -10.16,
      "real_local_pct": -1.3,
-     "days": 364
+     "days": 365
     }
    ],
    "strategies": [
     {
      "key": "nominal",
      "label": "Chase the headline rate",
-     "return_pct": 10.7,
+     "return_pct": 10.74,
      "note": "Every month, move to whichever country advertises the highest rate. The intuitive strategy, and the one the advert wants.",
      "legs": [
       {
@@ -1662,10 +1662,10 @@
       },
       {
        "from": "2026-12-01",
-       "to": "2026-12-16",
+       "to": "2026-12-17",
        "code": "TR",
        "country": "Türkiye",
-       "return_pct": 0.41,
+       "return_pct": 0.45,
        "chosen_on_pct": 37
       }
      ]
@@ -1673,7 +1673,7 @@
     {
      "key": "net",
      "label": "Chase the net return, monthly",
-     "return_pct": 6.49,
+     "return_pct": 6.27,
      "note": "Every month, move to whichever country actually paid the most in dollars the month before — after the currency moved.",
      "legs": [
       {
@@ -1766,10 +1766,10 @@
       },
       {
        "from": "2026-12-01",
-       "to": "2026-12-16",
+       "to": "2026-12-17",
        "code": "IN",
        "country": "India",
-       "return_pct": 0.66,
+       "return_pct": 0.45,
        "chosen_on_pct": 0.03
       }
      ]
@@ -1777,7 +1777,7 @@
     {
      "key": "net",
      "label": "Chase the net return, quarterly",
-     "return_pct": 10.31,
+     "return_pct": 10.36,
      "note": "The same rule, but only allowed to move once a quarter. Fewer moves, less whipsaw, and the number we would actually ship.",
      "legs": [
       {
@@ -1806,10 +1806,10 @@
       },
       {
        "from": "2026-10-01",
-       "to": "2026-12-16",
+       "to": "2026-12-17",
        "code": "TR",
        "country": "Türkiye",
-       "return_pct": 2.09,
+       "return_pct": 2.13,
        "chosen_on_pct": 0.03
       }
      ]
@@ -1817,15 +1817,15 @@
     {
      "key": "commit",
      "label": "Rank once, then leave it alone",
-     "return_pct": 0.21,
+     "return_pct": 0.82,
      "note": "Brazil won the first quarter on net return (9.47%) and was then left alone for the rest of the year. Rank the countries on the first three months, put the money in the winner, and do not touch it again. No hindsight, no churn — the honest test of whether the ranking is useful.",
      "legs": [
       {
        "from": "2026-03-02",
-       "to": "2026-12-16",
+       "to": "2026-12-17",
        "code": "BR",
        "country": "Brazil",
-       "return_pct": 0.21,
+       "return_pct": 0.82,
        "chosen_on_pct": 9.47
       }
      ]
@@ -1833,7 +1833,7 @@
     {
      "key": "best_single",
      "label": "Pick the winner in hindsight",
-     "return_pct": 13.54,
+     "return_pct": 13.58,
      "note": "Türkiye, held for the whole window. Impossible in advance; the number to beat."
     },
     {
@@ -1854,9 +1854,9 @@
    "network": "mainnet",
    "provider_error": "",
    "status": "ok",
-   "time": "2026-12-17T09:37:36.156399491Z",
+   "time": "2026-12-17T16:27:31.477339603Z",
    "venues_cached": 14,
-   "venues_updated": "2026-12-17T09:37:35.593825881Z",
+   "venues_updated": "2026-12-17T16:27:30.730430133Z",
    "version": "1.0.0"
   },
   "/api/v1/meta": {
@@ -1873,37 +1873,37 @@
   },
   "/api/v1/network": {
    "rpc_healthy": true,
-   "latest_ledger": 66041786,
+   "latest_ledger": 66046704,
    "protocol": 30,
-   "close_time": 1797500253,
+   "close_time": 1797524848,
    "base_fee_stroops": 100,
    "horizon_ok": true,
-   "checked_at": "2026-12-17T09:37:35.593826216Z"
+   "checked_at": "2026-12-17T16:27:30.730430554Z"
   },
   "/api/v1/plan?deposit=100": {
    "deposit_usd": 100,
    "legs": [
     {
      "venue_id": "defindex:CB2THYH3SM",
-     "label": "DeFindex savings pool CB2THY… (large, $6.5M)",
-     "amount_usd": 41.52,
-     "weight_bps": 4152,
-     "apy": 6.87,
+     "label": "DeFindex savings pool CB2THY… (large, $7.4M)",
+     "amount_usd": 42.84,
+     "weight_bps": 4284,
+     "apy": 7.25,
      "risk_band": "A",
      "risk": 38.2
     },
     {
      "venue_id": "defindex:CBNKCU3HGF",
-     "label": "DeFindex savings pool CBNKCU… ($145K)",
-     "amount_usd": 25.93,
-     "weight_bps": 2593,
-     "apy": 4.29,
+     "label": "DeFindex savings pool CBNKCU… ($144K)",
+     "amount_usd": 25.23,
+     "weight_bps": 2523,
+     "apy": 4.27,
      "risk_band": "A",
      "risk": 38.2
     }
    ],
-   "idle_usd": 32.55,
-   "blended_apy": 5.88,
+   "idle_usd": 31.93,
+   "blended_apy": 6.15,
    "portfolio_risk": 39.6,
    "portfolio_risk_base": 38.2,
    "correlation_penalty": 1.4,
@@ -1917,43 +1917,43 @@
     {
      "venue_id": "defindex:CAB4JOLSCN",
      "label": "DeFindex savings pool CAB4JO… (small, $6)",
-     "apy": 8.15,
+     "apy": 8.1,
      "reason": "Too small to be worth it: only $6 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CBDNA2NQF4",
      "label": "DeFindex savings pool CBDNA2… (small, $8076)",
-     "apy": 6.7,
+     "apy": 6.48,
      "reason": "Too small to be worth it: only $8076 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CD4JGS6BB5",
      "label": "DeFindex savings pool CD4JGS… (small, $13457)",
-     "apy": 4.44,
+     "apy": 4.42,
      "reason": "Too small to be worth it: only $13457 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CCDRFMZ7CH",
      "label": "DeFindex savings pool CCDRFM… (small, $4773)",
-     "apy": 4.36,
+     "apy": 4.33,
      "reason": "Too small to be worth it: only $4773 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CAWM7NKSYG",
      "label": "DeFindex savings pool CAWM7N… (small, $5698)",
-     "apy": 4.17,
+     "apy": 4.14,
      "reason": "Too small to be worth it: only $5698 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CC767WIU5Q",
      "label": "DeFindex savings pool CC767W… (small, $210)",
-     "apy": 3.83,
+     "apy": 3.81,
      "reason": "Too small to be worth it: only $210 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CBUJZL5QAD",
      "label": "DeFindex savings pool CBUJZL… (small, $4905)",
-     "apy": 3.76,
+     "apy": 3.73,
      "reason": "Too small to be worth it: only $4905 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
@@ -1970,53 +1970,53 @@
     },
     {
      "venue_id": "defindex:CCA2ZJP5BV",
-     "label": "DeFindex savings pool CCA2ZJ… (large, $10.5M)",
-     "apy": 3.72,
+     "label": "DeFindex savings pool CCA2ZJ… (large, $9.7M)",
+     "apy": 3.7,
      "reason": "Allocation ($22) is below the $25 minimum order size."
     },
     {
      "venue_id": "blend-pools-v2:ecf788e3",
      "label": "Blend — Fixed Pool",
-     "apy": 0.00165,
+     "apy": 0.00163,
      "reason": "Allocation ($0) is below the $25 minimum order size."
     }
    ],
    "policy_version": "policy-v1.2",
-   "generated_at": "2026-12-17T09:37:38.229296724Z"
+   "generated_at": "2026-12-17T16:27:47.175646215Z"
   },
   "/api/v1/plan?deposit=1000": {
    "deposit_usd": 1000,
    "legs": [
     {
      "venue_id": "defindex:CB2THYH3SM",
-     "label": "DeFindex savings pool CB2THY… (large, $6.5M)",
-     "amount_usd": 415.25,
-     "weight_bps": 4152,
-     "apy": 6.87,
+     "label": "DeFindex savings pool CB2THY… (large, $7.4M)",
+     "amount_usd": 428.43,
+     "weight_bps": 4284,
+     "apy": 7.25,
      "risk_band": "A",
      "risk": 38.2
     },
     {
      "venue_id": "defindex:CBNKCU3HGF",
-     "label": "DeFindex savings pool CBNKCU… ($145K)",
-     "amount_usd": 259.3,
-     "weight_bps": 2593,
-     "apy": 4.29,
+     "label": "DeFindex savings pool CBNKCU… ($144K)",
+     "amount_usd": 252.33,
+     "weight_bps": 2523,
+     "apy": 4.27,
      "risk_band": "A",
      "risk": 38.6
     },
     {
      "venue_id": "defindex:CCA2ZJP5BV",
-     "label": "DeFindex savings pool CCA2ZJ… (large, $10.5M)",
-     "amount_usd": 224.85,
-     "weight_bps": 2248,
-     "apy": 3.72,
+     "label": "DeFindex savings pool CCA2ZJ… (large, $9.7M)",
+     "amount_usd": 218.65,
+     "weight_bps": 2186,
+     "apy": 3.7,
      "risk_band": "A",
      "risk": 38.2
     }
    ],
-   "idle_usd": 100.6,
-   "blended_apy": 5.34,
+   "idle_usd": 100.59,
+   "blended_apy": 5.55,
    "portfolio_risk": 40.2,
    "portfolio_risk_base": 38.3,
    "correlation_penalty": 1.9,
@@ -2030,43 +2030,43 @@
     {
      "venue_id": "defindex:CAB4JOLSCN",
      "label": "DeFindex savings pool CAB4JO… (small, $6)",
-     "apy": 8.15,
+     "apy": 8.1,
      "reason": "Too small to be worth it: only $6 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CBDNA2NQF4",
      "label": "DeFindex savings pool CBDNA2… (small, $8076)",
-     "apy": 6.7,
+     "apy": 6.48,
      "reason": "Too small to be worth it: only $8076 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CD4JGS6BB5",
      "label": "DeFindex savings pool CD4JGS… (small, $13457)",
-     "apy": 4.44,
+     "apy": 4.42,
      "reason": "Too small to be worth it: only $13457 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CCDRFMZ7CH",
      "label": "DeFindex savings pool CCDRFM… (small, $4773)",
-     "apy": 4.36,
+     "apy": 4.33,
      "reason": "Too small to be worth it: only $4773 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CAWM7NKSYG",
      "label": "DeFindex savings pool CAWM7N… (small, $5698)",
-     "apy": 4.17,
+     "apy": 4.14,
      "reason": "Too small to be worth it: only $5698 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CC767WIU5Q",
      "label": "DeFindex savings pool CC767W… (small, $210)",
-     "apy": 3.83,
+     "apy": 3.81,
      "reason": "Too small to be worth it: only $210 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CBUJZL5QAD",
      "label": "DeFindex savings pool CBUJZL… (small, $4905)",
-     "apy": 3.76,
+     "apy": 3.73,
      "reason": "Too small to be worth it: only $4905 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
@@ -2084,47 +2084,47 @@
     {
      "venue_id": "blend-pools-v2:ecf788e3",
      "label": "Blend — Fixed Pool",
-     "apy": 0.00165,
+     "apy": 0.00163,
      "reason": "Allocation ($1) is below the $25 minimum order size."
     }
    ],
    "policy_version": "policy-v1.2",
-   "generated_at": "2026-12-17T09:37:38.230680976Z"
+   "generated_at": "2026-12-17T16:27:47.176841053Z"
   },
   "/api/v1/plan?deposit=10000": {
    "deposit_usd": 10000,
    "legs": [
     {
      "venue_id": "defindex:CB2THYH3SM",
-     "label": "DeFindex savings pool CB2THY… (large, $6.5M)",
-     "amount_usd": 4152.45,
-     "weight_bps": 4152,
-     "apy": 6.87,
+     "label": "DeFindex savings pool CB2THY… (large, $7.4M)",
+     "amount_usd": 4284.31,
+     "weight_bps": 4284,
+     "apy": 7.25,
      "risk_band": "A",
-     "risk": 38.3
+     "risk": 38.2
     },
     {
      "venue_id": "defindex:CBNKCU3HGF",
-     "label": "DeFindex savings pool CBNKCU… ($145K)",
-     "amount_usd": 2593.02,
-     "weight_bps": 2593,
-     "apy": 4.29,
+     "label": "DeFindex savings pool CBNKCU… ($144K)",
+     "amount_usd": 2523.31,
+     "weight_bps": 2523,
+     "apy": 4.27,
      "risk_band": "A",
      "risk": 42.3
     },
     {
      "venue_id": "defindex:CCA2ZJP5BV",
-     "label": "DeFindex savings pool CCA2ZJ… (large, $10.5M)",
-     "amount_usd": 2248.49,
-     "weight_bps": 2248,
-     "apy": 3.72,
+     "label": "DeFindex savings pool CCA2ZJ… (large, $9.7M)",
+     "amount_usd": 2186.47,
+     "weight_bps": 2186,
+     "apy": 3.7,
      "risk_band": "A",
      "risk": 38.2
     }
    ],
-   "idle_usd": 1006.04,
-   "blended_apy": 5.34,
-   "portfolio_risk": 41.4,
+   "idle_usd": 1005.91,
+   "blended_apy": 5.55,
+   "portfolio_risk": 41.3,
    "portfolio_risk_base": 39.4,
    "correlation_penalty": 1.9,
    "refusals": [
@@ -2137,43 +2137,43 @@
     {
      "venue_id": "defindex:CAB4JOLSCN",
      "label": "DeFindex savings pool CAB4JO… (small, $6)",
-     "apy": 8.15,
+     "apy": 8.1,
      "reason": "Too small to be worth it: only $6 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CBDNA2NQF4",
      "label": "DeFindex savings pool CBDNA2… (small, $8076)",
-     "apy": 6.7,
+     "apy": 6.48,
      "reason": "Too small to be worth it: only $8076 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CD4JGS6BB5",
      "label": "DeFindex savings pool CD4JGS… (small, $13457)",
-     "apy": 4.44,
+     "apy": 4.42,
      "reason": "Too small to be worth it: only $13457 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CCDRFMZ7CH",
      "label": "DeFindex savings pool CCDRFM… (small, $4773)",
-     "apy": 4.36,
+     "apy": 4.33,
      "reason": "Too small to be worth it: only $4773 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CAWM7NKSYG",
      "label": "DeFindex savings pool CAWM7N… (small, $5698)",
-     "apy": 4.17,
+     "apy": 4.14,
      "reason": "Too small to be worth it: only $5698 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CC767WIU5Q",
      "label": "DeFindex savings pool CC767W… (small, $210)",
-     "apy": 3.83,
+     "apy": 3.81,
      "reason": "Too small to be worth it: only $210 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CBUJZL5QAD",
      "label": "DeFindex savings pool CBUJZL… (small, $4905)",
-     "apy": 3.76,
+     "apy": 3.73,
      "reason": "Too small to be worth it: only $4905 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
@@ -2191,57 +2191,57 @@
     {
      "venue_id": "blend-pools-v2:ecf788e3",
      "label": "Blend — Fixed Pool",
-     "apy": 0.00165,
+     "apy": 0.00163,
      "reason": "Allocation ($6) is below the $25 minimum order size."
     }
    ],
    "policy_version": "policy-v1.2",
-   "generated_at": "2026-12-17T09:37:38.231817116Z"
+   "generated_at": "2026-12-17T16:27:47.17768598Z"
   },
   "/api/v1/plan?deposit=50000": {
    "deposit_usd": 50000,
    "legs": [
     {
      "venue_id": "defindex:CB2THYH3SM",
-     "label": "DeFindex savings pool CB2THY… (large, $6.5M)",
-     "amount_usd": 22367.58,
-     "weight_bps": 4473,
-     "apy": 6.87,
+     "label": "DeFindex savings pool CB2THY… (large, $7.4M)",
+     "amount_usd": 22871.05,
+     "weight_bps": 4574,
+     "apy": 7.25,
      "risk_band": "A",
      "risk": 38.6
     },
     {
      "venue_id": "defindex:CBNKCU3HGF",
-     "label": "DeFindex savings pool CBNKCU… ($145K)",
-     "amount_usd": 2892,
-     "weight_bps": 578,
-     "apy": 4.29,
+     "label": "DeFindex savings pool CBNKCU… ($144K)",
+     "amount_usd": 2881,
+     "weight_bps": 576,
+     "apy": 4.27,
      "risk_band": "A",
      "risk": 44.2
     },
     {
      "venue_id": "defindex:CCA2ZJP5BV",
-     "label": "DeFindex savings pool CCA2ZJ… (large, $10.5M)",
-     "amount_usd": 14502.1,
-     "weight_bps": 2900,
-     "apy": 3.72,
+     "label": "DeFindex savings pool CCA2ZJ… (large, $9.7M)",
+     "amount_usd": 14154.25,
+     "weight_bps": 2830,
+     "apy": 3.7,
      "risk_band": "A",
-     "risk": 38.4
+     "risk": 38.5
     },
     {
      "venue_id": "blend-pools-v2:ecf788e3",
      "label": "Blend — Fixed Pool",
-     "amount_usd": 5238.32,
-     "weight_bps": 1047,
-     "apy": 0.00165,
+     "amount_usd": 5093.7,
+     "weight_bps": 1018,
+     "apy": 0.00163,
      "risk_band": "C",
-     "risk": 60.6
+     "risk": 60.7
     }
    ],
    "idle_usd": 5000,
-   "blended_apy": 4.89,
+   "blended_apy": 5.12,
    "portfolio_risk": 42.7,
-   "portfolio_risk_base": 41.5,
+   "portfolio_risk_base": 41.4,
    "correlation_penalty": 1.3,
    "refusals": [
     {
@@ -2253,43 +2253,43 @@
     {
      "venue_id": "defindex:CAB4JOLSCN",
      "label": "DeFindex savings pool CAB4JO… (small, $6)",
-     "apy": 8.15,
+     "apy": 8.1,
      "reason": "Too small to be worth it: only $6 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CBDNA2NQF4",
      "label": "DeFindex savings pool CBDNA2… (small, $8076)",
-     "apy": 6.7,
+     "apy": 6.48,
      "reason": "Too small to be worth it: only $8076 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CD4JGS6BB5",
      "label": "DeFindex savings pool CD4JGS… (small, $13457)",
-     "apy": 4.44,
+     "apy": 4.42,
      "reason": "Too small to be worth it: only $13457 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CCDRFMZ7CH",
      "label": "DeFindex savings pool CCDRFM… (small, $4773)",
-     "apy": 4.36,
+     "apy": 4.33,
      "reason": "Too small to be worth it: only $4773 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CAWM7NKSYG",
      "label": "DeFindex savings pool CAWM7N… (small, $5698)",
-     "apy": 4.17,
+     "apy": 4.14,
      "reason": "Too small to be worth it: only $5698 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CC767WIU5Q",
      "label": "DeFindex savings pool CC767W… (small, $210)",
-     "apy": 3.83,
+     "apy": 3.81,
      "reason": "Too small to be worth it: only $210 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "venue_id": "defindex:CBUJZL5QAD",
      "label": "DeFindex savings pool CBUJZL… (small, $4905)",
-     "apy": 3.76,
+     "apy": 3.73,
      "reason": "Too small to be worth it: only $4905 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
@@ -2306,7 +2306,7 @@
     }
    ],
    "policy_version": "policy-v1.2",
-   "generated_at": "2026-12-17T09:37:38.233020269Z"
+   "generated_at": "2026-12-17T16:27:47.178540215Z"
   },
   "/api/v1/policy": {
    "chosen_by_measurement": {
@@ -2794,7 +2794,7 @@
    "venue_id": "blend-pools-v2:48c597dc"
   },
   "/api/v1/venues/blend-pools-v2:48c597dc?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "venue": {
     "id": "blend-pools-v2:48c597dc",
     "label": "Blend — YieldBlox Pool",
@@ -2808,7 +2808,7 @@
     "apy": 3.37263,
     "apy_base": 3.37263,
     "apy_reward": 0,
-    "apy_mean_30d": 5.72713,
+    "apy_mean_30d": 5.69898,
     "tvl_usd": 17342,
     "capacity_usd": 17342,
     "instant_exit": false,
@@ -2852,7 +2852,7 @@
       "oracle": 75
      },
      "version": "risk-model-v1.0",
-     "computed_at": "2026-12-17T09:37:38.707589949Z",
+     "computed_at": "2026-12-17T16:27:47.918105034Z",
      "stale": false,
      "input_hash": "81e2be0310d1fae2"
     },
@@ -3317,14 +3317,14 @@
     },
     {
      "date": "2026-12-17",
-     "apy": 0.00166,
-     "tvl_usd": 15998439
+     "apy": 0.00163,
+     "tvl_usd": 15117543
     }
    ],
    "venue_id": "blend-pools-v2:ecf788e3"
   },
   "/api/v1/venues/blend-pools-v2:ecf788e3?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "venue": {
     "id": "blend-pools-v2:ecf788e3",
     "label": "Blend — Fixed Pool",
@@ -3335,12 +3335,12 @@
     "source": "defillama",
     "chain": "Stellar",
     "protocol": "blend-pools-v2",
-    "apy": 0.00165,
-    "apy_base": 0.00165,
+    "apy": 0.00163,
+    "apy_base": 0.00163,
     "apy_reward": 0,
-    "apy_mean_30d": 4.38569,
-    "tvl_usd": 16268266,
-    "capacity_usd": 16268266,
+    "apy_mean_30d": 4.3231,
+    "tvl_usd": 15224367,
+    "capacity_usd": 15224367,
     "instant_exit": false,
     "audits": 3,
     "tier1_audit": true,
@@ -3382,7 +3382,7 @@
       "oracle": 35
      },
      "version": "risk-model-v1.0",
-     "computed_at": "2026-12-17T09:37:38.687896063Z",
+     "computed_at": "2026-12-17T16:27:47.884723462Z",
      "stale": false,
      "input_hash": "9a3b024b4af6c0b5"
     },
@@ -3393,7 +3393,7 @@
   },
   "/api/v1/venues/defindex:CA2FIPJ7U6/history?days=90": null,
   "/api/v1/venues/defindex:CA2FIPJ7U6?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "venue": {
     "id": "defindex:CA2FIPJ7U6",
     "label": "DeFindex savings pool CA2FIP… (small, $2033)",
@@ -3433,7 +3433,7 @@
       "oracle": 30
      },
      "version": "risk-model-v1.0",
-     "computed_at": "2026-12-17T09:37:38.728181872Z",
+     "computed_at": "2026-12-17T16:27:47.95316001Z",
      "stale": false,
      "input_hash": "5478a1a9aa961ded"
     },
@@ -3445,7 +3445,7 @@
   },
   "/api/v1/venues/defindex:CAB4JOLSCN/history?days=90": null,
   "/api/v1/venues/defindex:CAB4JOLSCN?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "venue": {
     "id": "defindex:CAB4JOLSCN",
     "label": "DeFindex savings pool CAB4JO… (small, $6)",
@@ -3456,11 +3456,11 @@
     "source": "defindex-discovery",
     "chain": "Stellar",
     "protocol": "defindex",
-    "apy": 8.15,
-    "apy_base": 8.15,
+    "apy": 8.1,
+    "apy_base": 8.1,
     "apy_reward": 0,
-    "tvl_usd": 5.5009454,
-    "capacity_usd": 5.5009454,
+    "tvl_usd": 5.5009455,
+    "capacity_usd": 5.5009455,
     "instant_exit": true,
     "audits": 2,
     "tier1_audit": false,
@@ -3485,18 +3485,18 @@
       "oracle": 30
      },
      "version": "risk-model-v1.0",
-     "computed_at": "2026-12-17T09:37:38.731097917Z",
+     "computed_at": "2026-12-17T16:27:47.955452224Z",
      "stale": false,
      "input_hash": "06017491c9ee1216"
     },
-    "net_score": 8.15,
+    "net_score": 8.1,
     "eligible": false,
     "refusal": "Too small to be worth it: only $6 is available to take out, which is not enough to guarantee you could leave quickly."
    }
   },
   "/api/v1/venues/defindex:CAWM7NKSYG/history?days=90": null,
   "/api/v1/venues/defindex:CAWM7NKSYG?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "venue": {
     "id": "defindex:CAWM7NKSYG",
     "label": "DeFindex savings pool CAWM7N… (small, $5698)",
@@ -3507,11 +3507,11 @@
     "source": "defindex-discovery",
     "chain": "Stellar",
     "protocol": "defindex",
-    "apy": 4.17,
-    "apy_base": 4.17,
+    "apy": 4.14,
+    "apy_base": 4.14,
     "apy_reward": 0,
-    "tvl_usd": 5697.9613083,
-    "capacity_usd": 5697.9613083,
+    "tvl_usd": 5697.961382,
+    "capacity_usd": 5697.961382,
     "instant_exit": true,
     "audits": 2,
     "tier1_audit": false,
@@ -3536,11 +3536,11 @@
       "oracle": 30
      },
      "version": "risk-model-v1.0",
-     "computed_at": "2026-12-17T09:37:38.730711626Z",
+     "computed_at": "2026-12-17T16:27:47.955112713Z",
      "stale": false,
      "input_hash": "0ae8c7ea2c4af8c1"
     },
-    "net_score": 4.17,
+    "net_score": 4.14,
     "max_position_usd": 114,
     "eligible": false,
     "refusal": "Too small to be worth it: only $5698 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -3548,10 +3548,10 @@
   },
   "/api/v1/venues/defindex:CB2THYH3SM/history?days=90": null,
   "/api/v1/venues/defindex:CB2THYH3SM?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "venue": {
     "id": "defindex:CB2THYH3SM",
-    "label": "DeFindex savings pool CB2THY… (large, $6.5M)",
+    "label": "DeFindex savings pool CB2THY… (large, $7.4M)",
     "kind": "vault",
     "project": "defindex",
     "address": "CB2THYH3SMWJQJUIDTZ6IJU5GJHIIBVBI4SI5NCNBG6BPQJL6UJSWGKE",
@@ -3559,11 +3559,11 @@
     "source": "defindex-discovery",
     "chain": "Stellar",
     "protocol": "defindex",
-    "apy": 6.87,
-    "apy_base": 6.87,
+    "apy": 7.25,
+    "apy_base": 7.25,
     "apy_reward": 0,
-    "tvl_usd": 6505910.7655044,
-    "capacity_usd": 6505910.7655044,
+    "tvl_usd": 7373553.7671561,
+    "capacity_usd": 7373553.7671561,
     "instant_exit": true,
     "audits": 2,
     "tier1_audit": false,
@@ -3588,18 +3588,18 @@
       "oracle": 30
      },
      "version": "risk-model-v1.0",
-     "computed_at": "2026-12-17T09:37:38.731928899Z",
+     "computed_at": "2026-12-17T16:27:47.956099368Z",
      "stale": false,
      "input_hash": "4acbbd0f686a4364"
     },
-    "net_score": 6.87,
-    "max_position_usd": 130118,
+    "net_score": 7.25,
+    "max_position_usd": 147471,
     "eligible": true
    }
   },
   "/api/v1/venues/defindex:CBDNA2NQF4/history?days=90": null,
   "/api/v1/venues/defindex:CBDNA2NQF4?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "venue": {
     "id": "defindex:CBDNA2NQF4",
     "label": "DeFindex savings pool CBDNA2… (small, $8076)",
@@ -3610,8 +3610,8 @@
     "source": "defindex-discovery",
     "chain": "Stellar",
     "protocol": "defindex",
-    "apy": 6.7,
-    "apy_base": 6.7,
+    "apy": 6.48,
+    "apy_base": 6.48,
     "apy_reward": 0,
     "tvl_usd": 8075.8884084,
     "capacity_usd": 8075.8884084,
@@ -3639,11 +3639,11 @@
       "oracle": 30
      },
      "version": "risk-model-v1.0",
-     "computed_at": "2026-12-17T09:37:38.732338513Z",
+     "computed_at": "2026-12-17T16:27:47.956511387Z",
      "stale": false,
      "input_hash": "05dfdb6ffe5c0f74"
     },
-    "net_score": 6.7,
+    "net_score": 6.48,
     "max_position_usd": 162,
     "eligible": false,
     "refusal": "Too small to be worth it: only $8076 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -3651,10 +3651,10 @@
   },
   "/api/v1/venues/defindex:CBNKCU3HGF/history?days=90": null,
   "/api/v1/venues/defindex:CBNKCU3HGF?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "venue": {
     "id": "defindex:CBNKCU3HGF",
-    "label": "DeFindex savings pool CBNKCU… ($145K)",
+    "label": "DeFindex savings pool CBNKCU… ($144K)",
     "kind": "vault",
     "project": "defindex",
     "address": "CBNKCU3HGFKHFOF7JTGXQCNKE3G3DXS5RDBQUKQMIIECYKXPIOUGB2S3",
@@ -3662,11 +3662,11 @@
     "source": "defindex-discovery",
     "chain": "Stellar",
     "protocol": "defindex",
-    "apy": 4.29,
-    "apy_base": 4.29,
+    "apy": 4.27,
+    "apy_base": 4.27,
     "apy_reward": 0,
-    "tvl_usd": 144606.0061963,
-    "capacity_usd": 144606.0061963,
+    "tvl_usd": 144074.375345,
+    "capacity_usd": 144074.375345,
     "instant_exit": true,
     "audits": 2,
     "tier1_audit": false,
@@ -3691,18 +3691,18 @@
       "oracle": 30
      },
      "version": "risk-model-v1.0",
-     "computed_at": "2026-12-17T09:37:38.727631729Z",
+     "computed_at": "2026-12-17T16:27:47.952697429Z",
      "stale": false,
      "input_hash": "511de267b8b8261c"
     },
-    "net_score": 4.29,
-    "max_position_usd": 2892,
+    "net_score": 4.27,
+    "max_position_usd": 2881,
     "eligible": true
    }
   },
   "/api/v1/venues/defindex:CBUJZL5QAD/history?days=90": null,
   "/api/v1/venues/defindex:CBUJZL5QAD?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "venue": {
     "id": "defindex:CBUJZL5QAD",
     "label": "DeFindex savings pool CBUJZL… (small, $4905)",
@@ -3713,11 +3713,11 @@
     "source": "defindex-discovery",
     "chain": "Stellar",
     "protocol": "defindex",
-    "apy": 3.76,
-    "apy_base": 3.76,
+    "apy": 3.73,
+    "apy_base": 3.73,
     "apy_reward": 0,
-    "tvl_usd": 4905.1545354,
-    "capacity_usd": 4905.1545354,
+    "tvl_usd": 4905.1546001,
+    "capacity_usd": 4905.1546001,
     "instant_exit": true,
     "audits": 2,
     "tier1_audit": false,
@@ -3742,11 +3742,11 @@
       "oracle": 30
      },
      "version": "risk-model-v1.0",
-     "computed_at": "2026-12-17T09:37:38.728688764Z",
+     "computed_at": "2026-12-17T16:27:47.953596782Z",
      "stale": false,
      "input_hash": "783d450ae1d51a06"
     },
-    "net_score": 3.76,
+    "net_score": 3.73,
     "max_position_usd": 98,
     "eligible": false,
     "refusal": "Too small to be worth it: only $4905 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -3754,7 +3754,7 @@
   },
   "/api/v1/venues/defindex:CC767WIU5Q/history?days=90": null,
   "/api/v1/venues/defindex:CC767WIU5Q?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "venue": {
     "id": "defindex:CC767WIU5Q",
     "label": "DeFindex savings pool CC767W… (small, $210)",
@@ -3765,11 +3765,11 @@
     "source": "defindex-discovery",
     "chain": "Stellar",
     "protocol": "defindex",
-    "apy": 3.83,
-    "apy_base": 3.83,
+    "apy": 3.81,
+    "apy_base": 3.81,
     "apy_reward": 0,
-    "tvl_usd": 209.5379374,
-    "capacity_usd": 209.5379374,
+    "tvl_usd": 209.537941,
+    "capacity_usd": 209.537941,
     "instant_exit": true,
     "audits": 2,
     "tier1_audit": false,
@@ -3794,11 +3794,11 @@
       "oracle": 30
      },
      "version": "risk-model-v1.0",
-     "computed_at": "2026-12-17T09:37:38.729738802Z",
+     "computed_at": "2026-12-17T16:27:47.954420531Z",
      "stale": false,
      "input_hash": "e4fba8b0d66097ad"
     },
-    "net_score": 3.83,
+    "net_score": 3.81,
     "max_position_usd": 4,
     "eligible": false,
     "refusal": "Too small to be worth it: only $210 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -3806,10 +3806,10 @@
   },
   "/api/v1/venues/defindex:CCA2ZJP5BV/history?days=90": null,
   "/api/v1/venues/defindex:CCA2ZJP5BV?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "venue": {
     "id": "defindex:CCA2ZJP5BV",
-    "label": "DeFindex savings pool CCA2ZJ… (large, $10.5M)",
+    "label": "DeFindex savings pool CCA2ZJ… (large, $9.7M)",
     "kind": "vault",
     "project": "defindex",
     "address": "CCA2ZJP5BVRXYTQH4FAGHCAUMRYCXVC4CRYC2NXHWMR7TIVX36U7F5HR",
@@ -3817,11 +3817,11 @@
     "source": "defindex-discovery",
     "chain": "Stellar",
     "protocol": "defindex",
-    "apy": 3.72,
-    "apy_base": 3.72,
+    "apy": 3.7,
+    "apy_base": 3.7,
     "apy_reward": 0,
-    "tvl_usd": 10477948.3791418,
-    "capacity_usd": 10477948.3791418,
+    "tvl_usd": 9667780.9327175,
+    "capacity_usd": 9667780.9327175,
     "instant_exit": true,
     "audits": 2,
     "tier1_audit": false,
@@ -3846,18 +3846,18 @@
       "oracle": 30
      },
      "version": "risk-model-v1.0",
-     "computed_at": "2026-12-17T09:37:38.731516067Z",
+     "computed_at": "2026-12-17T16:27:47.955764694Z",
      "stale": false,
      "input_hash": "9aaf3f367202605c"
     },
-    "net_score": 3.72,
-    "max_position_usd": 209559,
+    "net_score": 3.7,
+    "max_position_usd": 193356,
     "eligible": true
    }
   },
   "/api/v1/venues/defindex:CCDRFMZ7CH/history?days=90": null,
   "/api/v1/venues/defindex:CCDRFMZ7CH?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "venue": {
     "id": "defindex:CCDRFMZ7CH",
     "label": "DeFindex savings pool CCDRFM… (small, $4773)",
@@ -3868,11 +3868,11 @@
     "source": "defindex-discovery",
     "chain": "Stellar",
     "protocol": "defindex",
-    "apy": 4.36,
-    "apy_base": 4.36,
+    "apy": 4.33,
+    "apy_base": 4.33,
     "apy_reward": 0,
-    "tvl_usd": 4772.7168083,
-    "capacity_usd": 4772.7168083,
+    "tvl_usd": 4772.7168699,
+    "capacity_usd": 4772.7168699,
     "instant_exit": true,
     "audits": 2,
     "tier1_audit": false,
@@ -3897,11 +3897,11 @@
       "oracle": 30
      },
      "version": "risk-model-v1.0",
-     "computed_at": "2026-12-17T09:37:38.730207394Z",
+     "computed_at": "2026-12-17T16:27:47.954748235Z",
      "stale": false,
      "input_hash": "8e90fadbc0dd6e5d"
     },
-    "net_score": 4.36,
+    "net_score": 4.33,
     "max_position_usd": 95,
     "eligible": false,
     "refusal": "Too small to be worth it: only $4773 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -3909,7 +3909,7 @@
   },
   "/api/v1/venues/defindex:CD4JGS6BB5/history?days=90": null,
   "/api/v1/venues/defindex:CD4JGS6BB5?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "venue": {
     "id": "defindex:CD4JGS6BB5",
     "label": "DeFindex savings pool CD4JGS… (small, $13457)",
@@ -3920,11 +3920,11 @@
     "source": "defindex-discovery",
     "chain": "Stellar",
     "protocol": "defindex",
-    "apy": 4.44,
-    "apy_base": 4.44,
+    "apy": 4.42,
+    "apy_base": 4.42,
     "apy_reward": 0,
-    "tvl_usd": 13456.7486148,
-    "capacity_usd": 13456.7486148,
+    "tvl_usd": 13456.748788,
+    "capacity_usd": 13456.748788,
     "instant_exit": true,
     "audits": 2,
     "tier1_audit": false,
@@ -3949,11 +3949,11 @@
       "oracle": 30
      },
      "version": "risk-model-v1.0",
-     "computed_at": "2026-12-17T09:37:38.729212978Z",
+     "computed_at": "2026-12-17T16:27:47.953987966Z",
      "stale": false,
      "input_hash": "157a0704b15fe43c"
     },
-    "net_score": 4.44,
+    "net_score": 4.42,
     "max_position_usd": 269,
     "eligible": false,
     "refusal": "Too small to be worth it: only $13457 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -4421,7 +4421,7 @@
    "venue_id": "gami-labs:038cb9c0"
   },
   "/api/v1/venues/gami-labs:038cb9c0?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "venue": {
     "id": "gami-labs:038cb9c0",
     "label": "Gami earnUSDC (managed pool)",
@@ -4464,7 +4464,7 @@
       "oracle": 30
      },
      "version": "risk-model-v1.0",
-     "computed_at": "2026-12-17T09:37:38.23423436Z",
+     "computed_at": "2026-12-17T16:27:47.179314099Z",
      "stale": false,
      "input_hash": "e37bd80607ad0cba"
     },
@@ -4475,7 +4475,7 @@
    }
   },
   "/api/v1/venues?deposit=100": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "count": 14,
    "deposit_usd": 100,
    "provider_error": "",
@@ -4522,7 +4522,7 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.229631512Z",
+      "computed_at": "2026-12-17T16:27:47.175931144Z",
       "stale": false,
       "input_hash": "e37bd80607ad0cba"
      },
@@ -4541,11 +4541,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 8.15,
-     "apy_base": 8.15,
+     "apy": 8.1,
+     "apy_base": 8.1,
      "apy_reward": 0,
-     "tvl_usd": 5.5009454,
-     "capacity_usd": 5.5009454,
+     "tvl_usd": 5.5009455,
+     "capacity_usd": 5.5009455,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -4570,17 +4570,17 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.229631512Z",
+      "computed_at": "2026-12-17T16:27:47.175931144Z",
       "stale": false,
       "input_hash": "06017491c9ee1216"
      },
-     "net_score": 8.15,
+     "net_score": 8.1,
      "eligible": false,
      "refusal": "Too small to be worth it: only $6 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "id": "defindex:CB2THYH3SM",
-     "label": "DeFindex savings pool CB2THY… (large, $6.5M)",
+     "label": "DeFindex savings pool CB2THY… (large, $7.4M)",
      "kind": "vault",
      "project": "defindex",
      "address": "CB2THYH3SMWJQJUIDTZ6IJU5GJHIIBVBI4SI5NCNBG6BPQJL6UJSWGKE",
@@ -4588,11 +4588,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 6.87,
-     "apy_base": 6.87,
+     "apy": 7.25,
+     "apy_base": 7.25,
      "apy_reward": 0,
-     "tvl_usd": 6505910.7655044,
-     "capacity_usd": 6505910.7655044,
+     "tvl_usd": 7373553.7671561,
+     "capacity_usd": 7373553.7671561,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -4617,12 +4617,12 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.229631512Z",
+      "computed_at": "2026-12-17T16:27:47.175931144Z",
       "stale": false,
       "input_hash": "4acbbd0f686a4364"
      },
-     "net_score": 6.87,
-     "max_position_usd": 130118,
+     "net_score": 7.25,
+     "max_position_usd": 147471,
      "eligible": true
     },
     {
@@ -4635,8 +4635,8 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 6.7,
-     "apy_base": 6.7,
+     "apy": 6.48,
+     "apy_base": 6.48,
      "apy_reward": 0,
      "tvl_usd": 8075.8884084,
      "capacity_usd": 8075.8884084,
@@ -4664,11 +4664,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.229631512Z",
+      "computed_at": "2026-12-17T16:27:47.175931144Z",
       "stale": false,
       "input_hash": "05dfdb6ffe5c0f74"
      },
-     "net_score": 6.7,
+     "net_score": 6.48,
      "max_position_usd": 162,
      "eligible": false,
      "refusal": "Too small to be worth it: only $8076 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -4683,11 +4683,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.44,
-     "apy_base": 4.44,
+     "apy": 4.42,
+     "apy_base": 4.42,
      "apy_reward": 0,
-     "tvl_usd": 13456.7486148,
-     "capacity_usd": 13456.7486148,
+     "tvl_usd": 13456.748788,
+     "capacity_usd": 13456.748788,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -4712,11 +4712,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.229631512Z",
+      "computed_at": "2026-12-17T16:27:47.175931144Z",
       "stale": false,
       "input_hash": "157a0704b15fe43c"
      },
-     "net_score": 4.44,
+     "net_score": 4.42,
      "max_position_usd": 269,
      "eligible": false,
      "refusal": "Too small to be worth it: only $13457 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -4731,11 +4731,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.36,
-     "apy_base": 4.36,
+     "apy": 4.33,
+     "apy_base": 4.33,
      "apy_reward": 0,
-     "tvl_usd": 4772.7168083,
-     "capacity_usd": 4772.7168083,
+     "tvl_usd": 4772.7168699,
+     "capacity_usd": 4772.7168699,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -4760,18 +4760,18 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.229631512Z",
+      "computed_at": "2026-12-17T16:27:47.175931144Z",
       "stale": false,
       "input_hash": "8e90fadbc0dd6e5d"
      },
-     "net_score": 4.36,
+     "net_score": 4.33,
      "max_position_usd": 95,
      "eligible": false,
      "refusal": "Too small to be worth it: only $4773 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "id": "defindex:CBNKCU3HGF",
-     "label": "DeFindex savings pool CBNKCU… ($145K)",
+     "label": "DeFindex savings pool CBNKCU… ($144K)",
      "kind": "vault",
      "project": "defindex",
      "address": "CBNKCU3HGFKHFOF7JTGXQCNKE3G3DXS5RDBQUKQMIIECYKXPIOUGB2S3",
@@ -4779,11 +4779,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.29,
-     "apy_base": 4.29,
+     "apy": 4.27,
+     "apy_base": 4.27,
      "apy_reward": 0,
-     "tvl_usd": 144606.0061963,
-     "capacity_usd": 144606.0061963,
+     "tvl_usd": 144074.375345,
+     "capacity_usd": 144074.375345,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -4808,12 +4808,12 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.229631512Z",
+      "computed_at": "2026-12-17T16:27:47.175931144Z",
       "stale": false,
       "input_hash": "511de267b8b8261c"
      },
-     "net_score": 4.29,
-     "max_position_usd": 2892,
+     "net_score": 4.27,
+     "max_position_usd": 2881,
      "eligible": true
     },
     {
@@ -4826,11 +4826,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.17,
-     "apy_base": 4.17,
+     "apy": 4.14,
+     "apy_base": 4.14,
      "apy_reward": 0,
-     "tvl_usd": 5697.9613083,
-     "capacity_usd": 5697.9613083,
+     "tvl_usd": 5697.961382,
+     "capacity_usd": 5697.961382,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -4855,11 +4855,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.229631512Z",
+      "computed_at": "2026-12-17T16:27:47.175931144Z",
       "stale": false,
       "input_hash": "0ae8c7ea2c4af8c1"
      },
-     "net_score": 4.17,
+     "net_score": 4.14,
      "max_position_usd": 114,
      "eligible": false,
      "refusal": "Too small to be worth it: only $5698 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -4874,11 +4874,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 3.83,
-     "apy_base": 3.83,
+     "apy": 3.81,
+     "apy_base": 3.81,
      "apy_reward": 0,
-     "tvl_usd": 209.5379374,
-     "capacity_usd": 209.5379374,
+     "tvl_usd": 209.537941,
+     "capacity_usd": 209.537941,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -4903,11 +4903,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.229631512Z",
+      "computed_at": "2026-12-17T16:27:47.175931144Z",
       "stale": false,
       "input_hash": "e4fba8b0d66097ad"
      },
-     "net_score": 3.83,
+     "net_score": 3.81,
      "max_position_usd": 4,
      "eligible": false,
      "refusal": "Too small to be worth it: only $210 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -4922,11 +4922,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 3.76,
-     "apy_base": 3.76,
+     "apy": 3.73,
+     "apy_base": 3.73,
      "apy_reward": 0,
-     "tvl_usd": 4905.1545354,
-     "capacity_usd": 4905.1545354,
+     "tvl_usd": 4905.1546001,
+     "capacity_usd": 4905.1546001,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -4951,18 +4951,18 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.229631512Z",
+      "computed_at": "2026-12-17T16:27:47.175931144Z",
       "stale": false,
       "input_hash": "783d450ae1d51a06"
      },
-     "net_score": 3.76,
+     "net_score": 3.73,
      "max_position_usd": 98,
      "eligible": false,
      "refusal": "Too small to be worth it: only $4905 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "id": "defindex:CCA2ZJP5BV",
-     "label": "DeFindex savings pool CCA2ZJ… (large, $10.5M)",
+     "label": "DeFindex savings pool CCA2ZJ… (large, $9.7M)",
      "kind": "vault",
      "project": "defindex",
      "address": "CCA2ZJP5BVRXYTQH4FAGHCAUMRYCXVC4CRYC2NXHWMR7TIVX36U7F5HR",
@@ -4970,11 +4970,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 3.72,
-     "apy_base": 3.72,
+     "apy": 3.7,
+     "apy_base": 3.7,
      "apy_reward": 0,
-     "tvl_usd": 10477948.3791418,
-     "capacity_usd": 10477948.3791418,
+     "tvl_usd": 9667780.9327175,
+     "capacity_usd": 9667780.9327175,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -4999,12 +4999,12 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.229631512Z",
+      "computed_at": "2026-12-17T16:27:47.175931144Z",
       "stale": false,
       "input_hash": "9aaf3f367202605c"
      },
-     "net_score": 3.72,
-     "max_position_usd": 209559,
+     "net_score": 3.7,
+     "max_position_usd": 193356,
      "eligible": true
     },
     {
@@ -5020,7 +5020,7 @@
      "apy": 3.37263,
      "apy_base": 3.37263,
      "apy_reward": 0,
-     "apy_mean_30d": 5.72713,
+     "apy_mean_30d": 5.69898,
      "tvl_usd": 17342,
      "capacity_usd": 17342,
      "instant_exit": false,
@@ -5064,7 +5064,7 @@
        "oracle": 75
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.229631512Z",
+      "computed_at": "2026-12-17T16:27:47.175931144Z",
       "stale": false,
       "input_hash": "81e2be0310d1fae2"
      },
@@ -5112,7 +5112,7 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.229631512Z",
+      "computed_at": "2026-12-17T16:27:47.175931144Z",
       "stale": false,
       "input_hash": "5478a1a9aa961ded"
      },
@@ -5131,12 +5131,12 @@
      "source": "defillama",
      "chain": "Stellar",
      "protocol": "blend-pools-v2",
-     "apy": 0.00165,
-     "apy_base": 0.00165,
+     "apy": 0.00163,
+     "apy_base": 0.00163,
      "apy_reward": 0,
-     "apy_mean_30d": 4.38569,
-     "tvl_usd": 16268266,
-     "capacity_usd": 16268266,
+     "apy_mean_30d": 4.3231,
+     "tvl_usd": 15224367,
+     "capacity_usd": 15224367,
      "instant_exit": false,
      "audits": 3,
      "tier1_audit": true,
@@ -5178,7 +5178,7 @@
        "oracle": 35
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.229631512Z",
+      "computed_at": "2026-12-17T16:27:47.175931144Z",
       "stale": false,
       "input_hash": "9a3b024b4af6c0b5"
      },
@@ -5189,7 +5189,7 @@
    ]
   },
   "/api/v1/venues?deposit=1000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "count": 14,
    "deposit_usd": 1000,
    "provider_error": "",
@@ -5236,7 +5236,7 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.230946121Z",
+      "computed_at": "2026-12-17T16:27:47.177052441Z",
       "stale": false,
       "input_hash": "e37bd80607ad0cba"
      },
@@ -5255,11 +5255,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 8.15,
-     "apy_base": 8.15,
+     "apy": 8.1,
+     "apy_base": 8.1,
      "apy_reward": 0,
-     "tvl_usd": 5.5009454,
-     "capacity_usd": 5.5009454,
+     "tvl_usd": 5.5009455,
+     "capacity_usd": 5.5009455,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -5284,17 +5284,17 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.230946121Z",
+      "computed_at": "2026-12-17T16:27:47.177052441Z",
       "stale": false,
       "input_hash": "06017491c9ee1216"
      },
-     "net_score": 8.15,
+     "net_score": 8.1,
      "eligible": false,
      "refusal": "Too small to be worth it: only $6 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "id": "defindex:CB2THYH3SM",
-     "label": "DeFindex savings pool CB2THY… (large, $6.5M)",
+     "label": "DeFindex savings pool CB2THY… (large, $7.4M)",
      "kind": "vault",
      "project": "defindex",
      "address": "CB2THYH3SMWJQJUIDTZ6IJU5GJHIIBVBI4SI5NCNBG6BPQJL6UJSWGKE",
@@ -5302,11 +5302,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 6.87,
-     "apy_base": 6.87,
+     "apy": 7.25,
+     "apy_base": 7.25,
      "apy_reward": 0,
-     "tvl_usd": 6505910.7655044,
-     "capacity_usd": 6505910.7655044,
+     "tvl_usd": 7373553.7671561,
+     "capacity_usd": 7373553.7671561,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -5331,12 +5331,12 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.230946121Z",
+      "computed_at": "2026-12-17T16:27:47.177052441Z",
       "stale": false,
       "input_hash": "4acbbd0f686a4364"
      },
-     "net_score": 6.87,
-     "max_position_usd": 130118,
+     "net_score": 7.25,
+     "max_position_usd": 147471,
      "eligible": true
     },
     {
@@ -5349,8 +5349,8 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 6.7,
-     "apy_base": 6.7,
+     "apy": 6.48,
+     "apy_base": 6.48,
      "apy_reward": 0,
      "tvl_usd": 8075.8884084,
      "capacity_usd": 8075.8884084,
@@ -5378,11 +5378,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.230946121Z",
+      "computed_at": "2026-12-17T16:27:47.177052441Z",
       "stale": false,
       "input_hash": "05dfdb6ffe5c0f74"
      },
-     "net_score": 6.7,
+     "net_score": 6.48,
      "max_position_usd": 162,
      "eligible": false,
      "refusal": "Too small to be worth it: only $8076 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -5397,11 +5397,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.44,
-     "apy_base": 4.44,
+     "apy": 4.42,
+     "apy_base": 4.42,
      "apy_reward": 0,
-     "tvl_usd": 13456.7486148,
-     "capacity_usd": 13456.7486148,
+     "tvl_usd": 13456.748788,
+     "capacity_usd": 13456.748788,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -5426,11 +5426,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.230946121Z",
+      "computed_at": "2026-12-17T16:27:47.177052441Z",
       "stale": false,
       "input_hash": "157a0704b15fe43c"
      },
-     "net_score": 4.44,
+     "net_score": 4.42,
      "max_position_usd": 269,
      "eligible": false,
      "refusal": "Too small to be worth it: only $13457 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -5445,11 +5445,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.36,
-     "apy_base": 4.36,
+     "apy": 4.33,
+     "apy_base": 4.33,
      "apy_reward": 0,
-     "tvl_usd": 4772.7168083,
-     "capacity_usd": 4772.7168083,
+     "tvl_usd": 4772.7168699,
+     "capacity_usd": 4772.7168699,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -5474,18 +5474,18 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.230946121Z",
+      "computed_at": "2026-12-17T16:27:47.177052441Z",
       "stale": false,
       "input_hash": "8e90fadbc0dd6e5d"
      },
-     "net_score": 4.36,
+     "net_score": 4.33,
      "max_position_usd": 95,
      "eligible": false,
      "refusal": "Too small to be worth it: only $4773 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "id": "defindex:CBNKCU3HGF",
-     "label": "DeFindex savings pool CBNKCU… ($145K)",
+     "label": "DeFindex savings pool CBNKCU… ($144K)",
      "kind": "vault",
      "project": "defindex",
      "address": "CBNKCU3HGFKHFOF7JTGXQCNKE3G3DXS5RDBQUKQMIIECYKXPIOUGB2S3",
@@ -5493,11 +5493,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.29,
-     "apy_base": 4.29,
+     "apy": 4.27,
+     "apy_base": 4.27,
      "apy_reward": 0,
-     "tvl_usd": 144606.0061963,
-     "capacity_usd": 144606.0061963,
+     "tvl_usd": 144074.375345,
+     "capacity_usd": 144074.375345,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -5522,12 +5522,12 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.230946121Z",
+      "computed_at": "2026-12-17T16:27:47.177052441Z",
       "stale": false,
       "input_hash": "511de267b8b8261c"
      },
-     "net_score": 4.29,
-     "max_position_usd": 2892,
+     "net_score": 4.27,
+     "max_position_usd": 2881,
      "eligible": true
     },
     {
@@ -5540,11 +5540,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.17,
-     "apy_base": 4.17,
+     "apy": 4.14,
+     "apy_base": 4.14,
      "apy_reward": 0,
-     "tvl_usd": 5697.9613083,
-     "capacity_usd": 5697.9613083,
+     "tvl_usd": 5697.961382,
+     "capacity_usd": 5697.961382,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -5569,11 +5569,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.230946121Z",
+      "computed_at": "2026-12-17T16:27:47.177052441Z",
       "stale": false,
       "input_hash": "0ae8c7ea2c4af8c1"
      },
-     "net_score": 4.17,
+     "net_score": 4.14,
      "max_position_usd": 114,
      "eligible": false,
      "refusal": "Too small to be worth it: only $5698 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -5588,11 +5588,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 3.83,
-     "apy_base": 3.83,
+     "apy": 3.81,
+     "apy_base": 3.81,
      "apy_reward": 0,
-     "tvl_usd": 209.5379374,
-     "capacity_usd": 209.5379374,
+     "tvl_usd": 209.537941,
+     "capacity_usd": 209.537941,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -5617,11 +5617,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.230946121Z",
+      "computed_at": "2026-12-17T16:27:47.177052441Z",
       "stale": false,
       "input_hash": "e4fba8b0d66097ad"
      },
-     "net_score": 3.83,
+     "net_score": 3.81,
      "max_position_usd": 4,
      "eligible": false,
      "refusal": "Too small to be worth it: only $210 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -5636,11 +5636,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 3.76,
-     "apy_base": 3.76,
+     "apy": 3.73,
+     "apy_base": 3.73,
      "apy_reward": 0,
-     "tvl_usd": 4905.1545354,
-     "capacity_usd": 4905.1545354,
+     "tvl_usd": 4905.1546001,
+     "capacity_usd": 4905.1546001,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -5665,18 +5665,18 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.230946121Z",
+      "computed_at": "2026-12-17T16:27:47.177052441Z",
       "stale": false,
       "input_hash": "783d450ae1d51a06"
      },
-     "net_score": 3.76,
+     "net_score": 3.73,
      "max_position_usd": 98,
      "eligible": false,
      "refusal": "Too small to be worth it: only $4905 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "id": "defindex:CCA2ZJP5BV",
-     "label": "DeFindex savings pool CCA2ZJ… (large, $10.5M)",
+     "label": "DeFindex savings pool CCA2ZJ… (large, $9.7M)",
      "kind": "vault",
      "project": "defindex",
      "address": "CCA2ZJP5BVRXYTQH4FAGHCAUMRYCXVC4CRYC2NXHWMR7TIVX36U7F5HR",
@@ -5684,11 +5684,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 3.72,
-     "apy_base": 3.72,
+     "apy": 3.7,
+     "apy_base": 3.7,
      "apy_reward": 0,
-     "tvl_usd": 10477948.3791418,
-     "capacity_usd": 10477948.3791418,
+     "tvl_usd": 9667780.9327175,
+     "capacity_usd": 9667780.9327175,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -5713,12 +5713,12 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.230946121Z",
+      "computed_at": "2026-12-17T16:27:47.177052441Z",
       "stale": false,
       "input_hash": "9aaf3f367202605c"
      },
-     "net_score": 3.72,
-     "max_position_usd": 209559,
+     "net_score": 3.7,
+     "max_position_usd": 193356,
      "eligible": true
     },
     {
@@ -5734,7 +5734,7 @@
      "apy": 3.37263,
      "apy_base": 3.37263,
      "apy_reward": 0,
-     "apy_mean_30d": 5.72713,
+     "apy_mean_30d": 5.69898,
      "tvl_usd": 17342,
      "capacity_usd": 17342,
      "instant_exit": false,
@@ -5778,7 +5778,7 @@
        "oracle": 75
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.230946121Z",
+      "computed_at": "2026-12-17T16:27:47.177052441Z",
       "stale": false,
       "input_hash": "81e2be0310d1fae2"
      },
@@ -5826,7 +5826,7 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.230946121Z",
+      "computed_at": "2026-12-17T16:27:47.177052441Z",
       "stale": false,
       "input_hash": "5478a1a9aa961ded"
      },
@@ -5845,12 +5845,12 @@
      "source": "defillama",
      "chain": "Stellar",
      "protocol": "blend-pools-v2",
-     "apy": 0.00165,
-     "apy_base": 0.00165,
+     "apy": 0.00163,
+     "apy_base": 0.00163,
      "apy_reward": 0,
-     "apy_mean_30d": 4.38569,
-     "tvl_usd": 16268266,
-     "capacity_usd": 16268266,
+     "apy_mean_30d": 4.3231,
+     "tvl_usd": 15224367,
+     "capacity_usd": 15224367,
      "instant_exit": false,
      "audits": 3,
      "tier1_audit": true,
@@ -5892,7 +5892,7 @@
        "oracle": 35
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.230946121Z",
+      "computed_at": "2026-12-17T16:27:47.177052441Z",
       "stale": false,
       "input_hash": "9a3b024b4af6c0b5"
      },
@@ -5903,7 +5903,7 @@
    ]
   },
   "/api/v1/venues?deposit=10000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "count": 14,
    "deposit_usd": 10000,
    "provider_error": "",
@@ -5950,7 +5950,7 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.232045707Z",
+      "computed_at": "2026-12-17T16:27:47.177884549Z",
       "stale": false,
       "input_hash": "e37bd80607ad0cba"
      },
@@ -5969,11 +5969,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 8.15,
-     "apy_base": 8.15,
+     "apy": 8.1,
+     "apy_base": 8.1,
      "apy_reward": 0,
-     "tvl_usd": 5.5009454,
-     "capacity_usd": 5.5009454,
+     "tvl_usd": 5.5009455,
+     "capacity_usd": 5.5009455,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -5998,17 +5998,17 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.232045707Z",
+      "computed_at": "2026-12-17T16:27:47.177884549Z",
       "stale": false,
       "input_hash": "06017491c9ee1216"
      },
-     "net_score": 8.15,
+     "net_score": 8.1,
      "eligible": false,
      "refusal": "Too small to be worth it: only $6 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "id": "defindex:CB2THYH3SM",
-     "label": "DeFindex savings pool CB2THY… (large, $6.5M)",
+     "label": "DeFindex savings pool CB2THY… (large, $7.4M)",
      "kind": "vault",
      "project": "defindex",
      "address": "CB2THYH3SMWJQJUIDTZ6IJU5GJHIIBVBI4SI5NCNBG6BPQJL6UJSWGKE",
@@ -6016,11 +6016,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 6.87,
-     "apy_base": 6.87,
+     "apy": 7.25,
+     "apy_base": 7.25,
      "apy_reward": 0,
-     "tvl_usd": 6505910.7655044,
-     "capacity_usd": 6505910.7655044,
+     "tvl_usd": 7373553.7671561,
+     "capacity_usd": 7373553.7671561,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -6034,23 +6034,23 @@
       "Blend strategy (autocompound)"
      ],
      "risk": {
-      "score": 38.3,
+      "score": 38.2,
       "band": "A",
       "subs": {
        "contagion": 42,
        "contract": 55,
        "durability": 34,
        "governance": 45,
-       "liquidity": 20.5,
+       "liquidity": 20.4,
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.232045707Z",
+      "computed_at": "2026-12-17T16:27:47.177884549Z",
       "stale": false,
       "input_hash": "4acbbd0f686a4364"
      },
-     "net_score": 6.87,
-     "max_position_usd": 130118,
+     "net_score": 7.25,
+     "max_position_usd": 147471,
      "eligible": true
     },
     {
@@ -6063,8 +6063,8 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 6.7,
-     "apy_base": 6.7,
+     "apy": 6.48,
+     "apy_base": 6.48,
      "apy_reward": 0,
      "tvl_usd": 8075.8884084,
      "capacity_usd": 8075.8884084,
@@ -6092,11 +6092,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.232045707Z",
+      "computed_at": "2026-12-17T16:27:47.177884549Z",
       "stale": false,
       "input_hash": "05dfdb6ffe5c0f74"
      },
-     "net_score": 6.7,
+     "net_score": 6.48,
      "max_position_usd": 162,
      "eligible": false,
      "refusal": "Too small to be worth it: only $8076 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -6111,11 +6111,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.44,
-     "apy_base": 4.44,
+     "apy": 4.42,
+     "apy_base": 4.42,
      "apy_reward": 0,
-     "tvl_usd": 13456.7486148,
-     "capacity_usd": 13456.7486148,
+     "tvl_usd": 13456.748788,
+     "capacity_usd": 13456.748788,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -6140,11 +6140,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.232045707Z",
+      "computed_at": "2026-12-17T16:27:47.177884549Z",
       "stale": false,
       "input_hash": "157a0704b15fe43c"
      },
-     "net_score": 4.44,
+     "net_score": 4.42,
      "max_position_usd": 269,
      "eligible": false,
      "refusal": "Too small to be worth it: only $13457 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -6159,11 +6159,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.36,
-     "apy_base": 4.36,
+     "apy": 4.33,
+     "apy_base": 4.33,
      "apy_reward": 0,
-     "tvl_usd": 4772.7168083,
-     "capacity_usd": 4772.7168083,
+     "tvl_usd": 4772.7168699,
+     "capacity_usd": 4772.7168699,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -6188,18 +6188,18 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.232045707Z",
+      "computed_at": "2026-12-17T16:27:47.177884549Z",
       "stale": false,
       "input_hash": "8e90fadbc0dd6e5d"
      },
-     "net_score": 4.36,
+     "net_score": 4.33,
      "max_position_usd": 95,
      "eligible": false,
      "refusal": "Too small to be worth it: only $4773 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "id": "defindex:CBNKCU3HGF",
-     "label": "DeFindex savings pool CBNKCU… ($145K)",
+     "label": "DeFindex savings pool CBNKCU… ($144K)",
      "kind": "vault",
      "project": "defindex",
      "address": "CBNKCU3HGFKHFOF7JTGXQCNKE3G3DXS5RDBQUKQMIIECYKXPIOUGB2S3",
@@ -6207,11 +6207,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.29,
-     "apy_base": 4.29,
+     "apy": 4.27,
+     "apy_base": 4.27,
      "apy_reward": 0,
-     "tvl_usd": 144606.0061963,
-     "capacity_usd": 144606.0061963,
+     "tvl_usd": 144074.375345,
+     "capacity_usd": 144074.375345,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -6232,16 +6232,16 @@
        "contract": 55,
        "durability": 34,
        "governance": 45,
-       "liquidity": 40.7,
+       "liquidity": 40.8,
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.232045707Z",
+      "computed_at": "2026-12-17T16:27:47.177884549Z",
       "stale": false,
       "input_hash": "511de267b8b8261c"
      },
-     "net_score": 4.29,
-     "max_position_usd": 2892,
+     "net_score": 4.27,
+     "max_position_usd": 2881,
      "eligible": true
     },
     {
@@ -6254,11 +6254,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.17,
-     "apy_base": 4.17,
+     "apy": 4.14,
+     "apy_base": 4.14,
      "apy_reward": 0,
-     "tvl_usd": 5697.9613083,
-     "capacity_usd": 5697.9613083,
+     "tvl_usd": 5697.961382,
+     "capacity_usd": 5697.961382,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -6283,11 +6283,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.232045707Z",
+      "computed_at": "2026-12-17T16:27:47.177884549Z",
       "stale": false,
       "input_hash": "0ae8c7ea2c4af8c1"
      },
-     "net_score": 4.17,
+     "net_score": 4.14,
      "max_position_usd": 114,
      "eligible": false,
      "refusal": "Too small to be worth it: only $5698 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -6302,11 +6302,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 3.83,
-     "apy_base": 3.83,
+     "apy": 3.81,
+     "apy_base": 3.81,
      "apy_reward": 0,
-     "tvl_usd": 209.5379374,
-     "capacity_usd": 209.5379374,
+     "tvl_usd": 209.537941,
+     "capacity_usd": 209.537941,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -6331,11 +6331,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.232045707Z",
+      "computed_at": "2026-12-17T16:27:47.177884549Z",
       "stale": false,
       "input_hash": "e4fba8b0d66097ad"
      },
-     "net_score": 3.83,
+     "net_score": 3.81,
      "max_position_usd": 4,
      "eligible": false,
      "refusal": "Too small to be worth it: only $210 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -6350,11 +6350,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 3.76,
-     "apy_base": 3.76,
+     "apy": 3.73,
+     "apy_base": 3.73,
      "apy_reward": 0,
-     "tvl_usd": 4905.1545354,
-     "capacity_usd": 4905.1545354,
+     "tvl_usd": 4905.1546001,
+     "capacity_usd": 4905.1546001,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -6379,18 +6379,18 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.232045707Z",
+      "computed_at": "2026-12-17T16:27:47.177884549Z",
       "stale": false,
       "input_hash": "783d450ae1d51a06"
      },
-     "net_score": 3.76,
+     "net_score": 3.73,
      "max_position_usd": 98,
      "eligible": false,
      "refusal": "Too small to be worth it: only $4905 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "id": "defindex:CCA2ZJP5BV",
-     "label": "DeFindex savings pool CCA2ZJ… (large, $10.5M)",
+     "label": "DeFindex savings pool CCA2ZJ… (large, $9.7M)",
      "kind": "vault",
      "project": "defindex",
      "address": "CCA2ZJP5BVRXYTQH4FAGHCAUMRYCXVC4CRYC2NXHWMR7TIVX36U7F5HR",
@@ -6398,11 +6398,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 3.72,
-     "apy_base": 3.72,
+     "apy": 3.7,
+     "apy_base": 3.7,
      "apy_reward": 0,
-     "tvl_usd": 10477948.3791418,
-     "capacity_usd": 10477948.3791418,
+     "tvl_usd": 9667780.9327175,
+     "capacity_usd": 9667780.9327175,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -6427,12 +6427,12 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.232045707Z",
+      "computed_at": "2026-12-17T16:27:47.177884549Z",
       "stale": false,
       "input_hash": "9aaf3f367202605c"
      },
-     "net_score": 3.72,
-     "max_position_usd": 209559,
+     "net_score": 3.7,
+     "max_position_usd": 193356,
      "eligible": true
     },
     {
@@ -6448,7 +6448,7 @@
      "apy": 3.37263,
      "apy_base": 3.37263,
      "apy_reward": 0,
-     "apy_mean_30d": 5.72713,
+     "apy_mean_30d": 5.69898,
      "tvl_usd": 17342,
      "capacity_usd": 17342,
      "instant_exit": false,
@@ -6492,7 +6492,7 @@
        "oracle": 75
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.232045707Z",
+      "computed_at": "2026-12-17T16:27:47.177884549Z",
       "stale": false,
       "input_hash": "81e2be0310d1fae2"
      },
@@ -6540,7 +6540,7 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.232045707Z",
+      "computed_at": "2026-12-17T16:27:47.177884549Z",
       "stale": false,
       "input_hash": "5478a1a9aa961ded"
      },
@@ -6559,12 +6559,12 @@
      "source": "defillama",
      "chain": "Stellar",
      "protocol": "blend-pools-v2",
-     "apy": 0.00165,
-     "apy_base": 0.00165,
+     "apy": 0.00163,
+     "apy_base": 0.00163,
      "apy_reward": 0,
-     "apy_mean_30d": 4.38569,
-     "tvl_usd": 16268266,
-     "capacity_usd": 16268266,
+     "apy_mean_30d": 4.3231,
+     "tvl_usd": 15224367,
+     "capacity_usd": 15224367,
      "instant_exit": false,
      "audits": 3,
      "tier1_audit": true,
@@ -6606,7 +6606,7 @@
        "oracle": 35
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.232045707Z",
+      "computed_at": "2026-12-17T16:27:47.177884549Z",
       "stale": false,
       "input_hash": "9a3b024b4af6c0b5"
      },
@@ -6617,7 +6617,7 @@
    ]
   },
   "/api/v1/venues?deposit=50000": {
-   "as_of": "2026-12-17T09:37:35.593825881Z",
+   "as_of": "2026-12-17T16:27:30.730430133Z",
    "count": 14,
    "deposit_usd": 50000,
    "provider_error": "",
@@ -6664,7 +6664,7 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.233324831Z",
+      "computed_at": "2026-12-17T16:27:47.178752054Z",
       "stale": false,
       "input_hash": "e37bd80607ad0cba"
      },
@@ -6683,11 +6683,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 8.15,
-     "apy_base": 8.15,
+     "apy": 8.1,
+     "apy_base": 8.1,
      "apy_reward": 0,
-     "tvl_usd": 5.5009454,
-     "capacity_usd": 5.5009454,
+     "tvl_usd": 5.5009455,
+     "capacity_usd": 5.5009455,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -6712,17 +6712,17 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.233324831Z",
+      "computed_at": "2026-12-17T16:27:47.178752054Z",
       "stale": false,
       "input_hash": "06017491c9ee1216"
      },
-     "net_score": 8.15,
+     "net_score": 8.1,
      "eligible": false,
      "refusal": "Too small to be worth it: only $6 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "id": "defindex:CB2THYH3SM",
-     "label": "DeFindex savings pool CB2THY… (large, $6.5M)",
+     "label": "DeFindex savings pool CB2THY… (large, $7.4M)",
      "kind": "vault",
      "project": "defindex",
      "address": "CB2THYH3SMWJQJUIDTZ6IJU5GJHIIBVBI4SI5NCNBG6BPQJL6UJSWGKE",
@@ -6730,11 +6730,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 6.87,
-     "apy_base": 6.87,
+     "apy": 7.25,
+     "apy_base": 7.25,
      "apy_reward": 0,
-     "tvl_usd": 6505910.7655044,
-     "capacity_usd": 6505910.7655044,
+     "tvl_usd": 7373553.7671561,
+     "capacity_usd": 7373553.7671561,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -6755,16 +6755,16 @@
        "contract": 55,
        "durability": 34,
        "governance": 45,
-       "liquidity": 22.3,
+       "liquidity": 22,
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.233324831Z",
+      "computed_at": "2026-12-17T16:27:47.178752054Z",
       "stale": false,
       "input_hash": "4acbbd0f686a4364"
      },
-     "net_score": 6.87,
-     "max_position_usd": 130118,
+     "net_score": 7.25,
+     "max_position_usd": 147471,
      "eligible": true
     },
     {
@@ -6777,8 +6777,8 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 6.7,
-     "apy_base": 6.7,
+     "apy": 6.48,
+     "apy_base": 6.48,
      "apy_reward": 0,
      "tvl_usd": 8075.8884084,
      "capacity_usd": 8075.8884084,
@@ -6806,11 +6806,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.233324831Z",
+      "computed_at": "2026-12-17T16:27:47.178752054Z",
       "stale": false,
       "input_hash": "05dfdb6ffe5c0f74"
      },
-     "net_score": 6.7,
+     "net_score": 6.48,
      "max_position_usd": 162,
      "eligible": false,
      "refusal": "Too small to be worth it: only $8076 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -6825,11 +6825,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.44,
-     "apy_base": 4.44,
+     "apy": 4.42,
+     "apy_base": 4.42,
      "apy_reward": 0,
-     "tvl_usd": 13456.7486148,
-     "capacity_usd": 13456.7486148,
+     "tvl_usd": 13456.748788,
+     "capacity_usd": 13456.748788,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -6854,11 +6854,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.233324831Z",
+      "computed_at": "2026-12-17T16:27:47.178752054Z",
       "stale": false,
       "input_hash": "157a0704b15fe43c"
      },
-     "net_score": 4.44,
+     "net_score": 4.42,
      "max_position_usd": 269,
      "eligible": false,
      "refusal": "Too small to be worth it: only $13457 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -6873,11 +6873,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.36,
-     "apy_base": 4.36,
+     "apy": 4.33,
+     "apy_base": 4.33,
      "apy_reward": 0,
-     "tvl_usd": 4772.7168083,
-     "capacity_usd": 4772.7168083,
+     "tvl_usd": 4772.7168699,
+     "capacity_usd": 4772.7168699,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -6902,18 +6902,18 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.233324831Z",
+      "computed_at": "2026-12-17T16:27:47.178752054Z",
       "stale": false,
       "input_hash": "8e90fadbc0dd6e5d"
      },
-     "net_score": 4.36,
+     "net_score": 4.33,
      "max_position_usd": 95,
      "eligible": false,
      "refusal": "Too small to be worth it: only $4773 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "id": "defindex:CBNKCU3HGF",
-     "label": "DeFindex savings pool CBNKCU… ($145K)",
+     "label": "DeFindex savings pool CBNKCU… ($144K)",
      "kind": "vault",
      "project": "defindex",
      "address": "CBNKCU3HGFKHFOF7JTGXQCNKE3G3DXS5RDBQUKQMIIECYKXPIOUGB2S3",
@@ -6921,11 +6921,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.29,
-     "apy_base": 4.29,
+     "apy": 4.27,
+     "apy_base": 4.27,
      "apy_reward": 0,
-     "tvl_usd": 144606.0061963,
-     "capacity_usd": 144606.0061963,
+     "tvl_usd": 144074.375345,
+     "capacity_usd": 144074.375345,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -6950,12 +6950,12 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.233324831Z",
+      "computed_at": "2026-12-17T16:27:47.178752054Z",
       "stale": false,
       "input_hash": "511de267b8b8261c"
      },
-     "net_score": 4.29,
-     "max_position_usd": 2892,
+     "net_score": 4.27,
+     "max_position_usd": 2881,
      "eligible": true
     },
     {
@@ -6968,11 +6968,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 4.17,
-     "apy_base": 4.17,
+     "apy": 4.14,
+     "apy_base": 4.14,
      "apy_reward": 0,
-     "tvl_usd": 5697.9613083,
-     "capacity_usd": 5697.9613083,
+     "tvl_usd": 5697.961382,
+     "capacity_usd": 5697.961382,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -6997,11 +6997,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.233324831Z",
+      "computed_at": "2026-12-17T16:27:47.178752054Z",
       "stale": false,
       "input_hash": "0ae8c7ea2c4af8c1"
      },
-     "net_score": 4.17,
+     "net_score": 4.14,
      "max_position_usd": 114,
      "eligible": false,
      "refusal": "Too small to be worth it: only $5698 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -7016,11 +7016,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 3.83,
-     "apy_base": 3.83,
+     "apy": 3.81,
+     "apy_base": 3.81,
      "apy_reward": 0,
-     "tvl_usd": 209.5379374,
-     "capacity_usd": 209.5379374,
+     "tvl_usd": 209.537941,
+     "capacity_usd": 209.537941,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -7045,11 +7045,11 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.233324831Z",
+      "computed_at": "2026-12-17T16:27:47.178752054Z",
       "stale": false,
       "input_hash": "e4fba8b0d66097ad"
      },
-     "net_score": 3.83,
+     "net_score": 3.81,
      "max_position_usd": 4,
      "eligible": false,
      "refusal": "Too small to be worth it: only $210 is available to take out, which is not enough to guarantee you could leave quickly."
@@ -7064,11 +7064,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 3.76,
-     "apy_base": 3.76,
+     "apy": 3.73,
+     "apy_base": 3.73,
      "apy_reward": 0,
-     "tvl_usd": 4905.1545354,
-     "capacity_usd": 4905.1545354,
+     "tvl_usd": 4905.1546001,
+     "capacity_usd": 4905.1546001,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -7093,18 +7093,18 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.233324831Z",
+      "computed_at": "2026-12-17T16:27:47.178752054Z",
       "stale": false,
       "input_hash": "783d450ae1d51a06"
      },
-     "net_score": 3.76,
+     "net_score": 3.73,
      "max_position_usd": 98,
      "eligible": false,
      "refusal": "Too small to be worth it: only $4905 is available to take out, which is not enough to guarantee you could leave quickly."
     },
     {
      "id": "defindex:CCA2ZJP5BV",
-     "label": "DeFindex savings pool CCA2ZJ… (large, $10.5M)",
+     "label": "DeFindex savings pool CCA2ZJ… (large, $9.7M)",
      "kind": "vault",
      "project": "defindex",
      "address": "CCA2ZJP5BVRXYTQH4FAGHCAUMRYCXVC4CRYC2NXHWMR7TIVX36U7F5HR",
@@ -7112,11 +7112,11 @@
      "source": "defindex-discovery",
      "chain": "Stellar",
      "protocol": "defindex",
-     "apy": 3.72,
-     "apy_base": 3.72,
+     "apy": 3.7,
+     "apy_base": 3.7,
      "apy_reward": 0,
-     "tvl_usd": 10477948.3791418,
-     "capacity_usd": 10477948.3791418,
+     "tvl_usd": 9667780.9327175,
+     "capacity_usd": 9667780.9327175,
      "instant_exit": true,
      "audits": 2,
      "tier1_audit": false,
@@ -7130,23 +7130,23 @@
       "Blend strategy (autocompound)"
      ],
      "risk": {
-      "score": 38.4,
+      "score": 38.5,
       "band": "A",
       "subs": {
        "contagion": 42,
        "contract": 55,
        "durability": 34,
        "governance": 45,
-       "liquidity": 21.4,
+       "liquidity": 21.6,
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.233324831Z",
+      "computed_at": "2026-12-17T16:27:47.178752054Z",
       "stale": false,
       "input_hash": "9aaf3f367202605c"
      },
-     "net_score": 3.72,
-     "max_position_usd": 209559,
+     "net_score": 3.7,
+     "max_position_usd": 193356,
      "eligible": true
     },
     {
@@ -7162,7 +7162,7 @@
      "apy": 3.37263,
      "apy_base": 3.37263,
      "apy_reward": 0,
-     "apy_mean_30d": 5.72713,
+     "apy_mean_30d": 5.69898,
      "tvl_usd": 17342,
      "capacity_usd": 17342,
      "instant_exit": false,
@@ -7206,7 +7206,7 @@
        "oracle": 75
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.233324831Z",
+      "computed_at": "2026-12-17T16:27:47.178752054Z",
       "stale": false,
       "input_hash": "81e2be0310d1fae2"
      },
@@ -7254,7 +7254,7 @@
        "oracle": 30
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.233324831Z",
+      "computed_at": "2026-12-17T16:27:47.178752054Z",
       "stale": false,
       "input_hash": "5478a1a9aa961ded"
      },
@@ -7273,12 +7273,12 @@
      "source": "defillama",
      "chain": "Stellar",
      "protocol": "blend-pools-v2",
-     "apy": 0.00165,
-     "apy_base": 0.00165,
+     "apy": 0.00163,
+     "apy_base": 0.00163,
      "apy_reward": 0,
-     "apy_mean_30d": 4.38569,
-     "tvl_usd": 16268266,
-     "capacity_usd": 16268266,
+     "apy_mean_30d": 4.3231,
+     "tvl_usd": 15224367,
+     "capacity_usd": 15224367,
      "instant_exit": false,
      "audits": 3,
      "tier1_audit": true,
@@ -7309,18 +7309,18 @@
       }
      ],
      "risk": {
-      "score": 60.6,
+      "score": 60.7,
       "band": "C",
       "subs": {
        "contagion": 73,
        "contract": 94,
        "durability": 55,
        "governance": 55,
-       "liquidity": 35.9,
+       "liquidity": 36,
        "oracle": 35
       },
       "version": "risk-model-v1.0",
-      "computed_at": "2026-12-17T09:37:38.233324831Z",
+      "computed_at": "2026-12-17T16:27:47.178752054Z",
       "stale": false,
       "input_hash": "9a3b024b4af6c0b5"
      },
